@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Ilham Hafizt</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header Content -->
+    <header class="container-header">
+        <!-- Logo -->
+        <div class="brand">
+            <img src="assets/logo.png" class="brand-logo" alt="logo">
+            <div class="brand-name">Ilham Hafizt</div>
+        </div>
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="#home" class="navbar-a">Home</a>
+            <a href="#ourprofile" class="navbar-a">Our Profile</a>
+            <a href="#portofolio" class="navbar-a">Portofolio</a>
+            <a href="#messageus" class="navbar-a">Message Us</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home -->
+        <section id="home" class="home">
+            <h1 id="welcomeText">Hi, Welcome to Our Website</h1>
+            <p>Empowering Mathematics Learning Through Digital Technology</p>
+            <a href="#messageus" class="btn-contact">Contact Us</a>
+        </section>
+
+        <!-- Our Profile -->
+        <section id="ourprofile" class="ourprofile">
+            <h2>Our Profile</h2>
+            <p class="subtitle">We help create mathematics educational websites that make learning more accessible and meaningful. <br/>Through intuitive design and interactive features, we support students and educators <br/>in understanding mathematical concepts more easily and effectively.</p>
+            <div class="profile-cards">
+                <div class="card">
+                    <h3>Vision</h3>
+                    <p>To create mathematics-focused educational websites that simplify learning and benefit a broad audience.</p>
+                </div>
+                <div class="card">
+                    <h3>Mission</h3>
+                    <p>Providing a platform for learning mathematics through an interesting and interactive website</p>
+                </div>
+                <div class="card">
+                    <h3>Service</h3>
+                    <p>Developing a mathematics learning media website</p>
+                </div>
+            </div>
+        </section>
+        <!-- Portofolio -->
+        <section id="portofolio" class="portofolio">
+            <h2>Portofolio</h2>
+            <p class="subtitle">Some of our recent projects in educational technology</p>
+            <div class="portofolio-grid">
+                <div class="card">
+                    <h3>TrigoLab</h3>
+                    <p>Interactive Trigonometry Learning Platform</p>
+                </div>
+                <div class="card">
+                    <h3>Math Learning Website</h3>
+                    <p>Interactive mathematics website for junior high students.</p>
+                </div>
+                <div class="card">
+                    <h3>Company Profile Website</h3>
+                    <p>Responsive company profile website with form validation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Us -->
+        <section id="messageus" class="messageus">
+            <h2>Message Us</h2>
+            <div class="container-messageus">
+                <!-- Form -->
+                <form class="form-grid">
+                    <label>Nama</label>
+                    <span>:</span>
+                    <input type="text" placeholder="Your Name">
+
+                    <label>Date of Birth</label>
+                    <span>:</span>
+                    <input type="date" value="2025-12-20">
+
+                    <label>Gender</label>
+                    <span>:</span>
+                    <!-- Gender Group -->
+                    <div class="gender-group">
+                        <label class="gender-item">
+                            <input type="radio" name="gender" value="male"> Male
+                        </label>
+                        
+                        <label class="gender-item">
+                            <input type="radio" name="gender" value="female"> Female
+                        </label>
+                        
+                    </div>
+
+                    <label>Message</label>
+                    <span>:</span>
+                    <textarea placeholder="Your Message"></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
+                <div class="result">
+                    <h2 class="result-h2">Submitted Data</h2>
+                    <p id="resultText">No data submitted yet.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Ilham Hafizt. All rights reserved</p>
+    </footer>
+
+    <!-- Eksternal Js -->
+    <script src="js/script.js"></script>
+</body>
+</html>

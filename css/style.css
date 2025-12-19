@@ -1,0 +1,340 @@
+* {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Header */
+.container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    padding: 5px 30px;
+    background: #5B6FD6;
+    width: 100%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-logo {
+    height: auto;
+    width: 80px;
+}
+
+.brand-name {
+    font-weight: bold;
+    font-size: 25px;
+    color: #e8e8e8;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-a {
+    color: #e8e8e8;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.navbar-a:hover {
+    color: #6F87E8;
+}
+
+/* Home */
+.home{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    flex-direction: column;
+    color: #e8e8e8;
+    background: linear-gradient(135deg,  #5B6FD6 0%, #6A5BD1 50%, #7A5BA8 100%);
+}
+
+.home h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn-contact {
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    color:#6A5BD1;
+    background: #e8e8e8;
+}
+
+/* Our Profile */
+.ourprofile {
+    padding: 130px 20px;
+    text-align: center;
+    height: 100vh;
+    margin-top: 40px;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #64748b;
+    font-size: 18px;
+    margin-bottom: 80px;
+}
+
+.profile-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 35px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 260px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    text-align: center;
+    font-size: 18px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Portofolio */
+.portofolio {
+    padding: 60px 20px;
+    background: white;
+    text-align: center;
+    height: 100vh;
+    padding: 130px 20px;
+}
+
+.portofolio-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.portofolio-card {
+    width: 260px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Message Us */
+.messageus {
+    padding: 130px 20px;
+    background: linear-gradient(135deg, #f1f5f9, #e0e7ff);
+    height: 100vh;
+}
+
+.messageus h2 {
+    text-align: center;
+}
+
+.container-messageus {
+    display: flex;
+    gap: 55px;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form-grid {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    display: grid;
+    grid-template-columns: 140px 10px 1fr;
+    row-gap: 16px;
+    align-items: center;
+    width: 550px;
+}
+
+.form-grid label {
+    text-align: left;
+    font-weight: 500;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #c7d2fe;
+}
+
+texarea {
+    height: 90px;
+    resize: none;
+}
+
+.gender-group {
+    display: flex;
+    gap: 25px;
+}
+
+.gender-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+button {
+    grid-column: 3;
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg,  #5B6FD6 0%, #6A5BD1 50%, #7A5BA8 100%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.result {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    width: 330px;
+}
+
+.footer {
+    background-color: #1e293b;
+    color: #e8e8e8;
+    padding: 20px;
+    text-align: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* Responsive */
+/* ============================= */
+/* RESPONSIVE MOBILE */
+/* ============================= */
+@media (max-width: 768px) {
+
+    /* ===== Global Fix ===== */
+    section {
+        height: auto !important;
+        min-height: auto;
+        padding: 80px 20px;
+    }
+
+    body {
+        background-color: #f1f5f9;
+    }
+
+    /* ===== Header ===== */
+    .container-header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .navbar-a {
+        font-size: 16px;
+    }
+
+    /* ===== Home ===== */
+    .home {
+        min-height: 100vh;
+        padding-top: 120px;
+    }
+
+    .home h1 {
+        font-size: 26px;
+    }
+
+    .home p {
+        font-size: 15px;
+    }
+
+    /* ===== Our Profile ===== */
+    .profile-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* ===== Portofolio (FIX TABRAKAN) ===== */
+    .portofolio {
+        background-color: #ffffff;
+    }
+
+    .portofolio-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* ===== Message Us ===== */
+    .container-messageus {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0;
+    }
+
+    .form-grid {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    /* Hide label & colon, BUT NOT gender */
+    .form-grid > label,
+    .form-grid > span {
+        display: none;
+    }
+
+    /* Gender MUST stay visible */
+    .gender-group {
+        display: flex;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    button {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    .result {
+        width: 100%;
+    }
+}
